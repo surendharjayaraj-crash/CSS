@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #one{
+            display: inline;
+            
+        }
+        #two a{
+            display: block;
+        }
+
+        #one #two{
+            display: none;
+        }
+        #one:hover #two{
+            display: block;
+            background-color: chocolate;
+        }
+    </style>
+</head>
+<body>
+    <div id="one">
+        <button>Details</button>
+        <div id="two">
+            <a href="#">One</a>
+            <a href="#">One</a>
+            <a href="#">One</a>
+            <a href="#">One</a>
+        </div>
+    </div>
+</body>
+</html>
